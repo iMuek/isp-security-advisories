@@ -17,3 +17,5 @@ date_utc,id,cve,product,cvss_v4,cvss_v3,cvss_source,severity,advisory,cve_publis
 2026-11-27,MITS-2026-0016,,MikroWisp,,,,Not rated,advisories/2026-11-27-MikroWisp-end-of-life-PHP.md,
 2026-11-28,MITS-2026-0017,CVE-2026-111497,Brotli / Node.js,9.2,9.8,Google,Critical,advisories/2026-11-28-CVE-2026-111497.md,2026-10-22
 2026-11-28,MITS-2026-0018,CVE-2026-24061,GNU InetUtils telnetd,,9.8,CVE record / NVD,Critical,advisories/2026-11-28-CVE-2026-24061.md,2026-01-21
+2026-11-28,MITS-2026-0019,CVE-2026-31431,Linux kernel (incl. Proxmox VE),,7.8,CVE record / NVD,High,advisories/2026-11-28-CVE-2026-31431.md,2026-04-22
+2026-11-28,MITS-2026-0020,CVE-2026-46242,Linux kernel (incl. Proxmox VE),,7.8,CVE record / NVD,High,advisories/2026-11-28-CVE-2026-46242.md,2026-05-30

@@ -24,6 +24,8 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | 4.0: 9.2 · 3.1: 9.8 (Google / NVD) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | 4.0: 9.2 · 3.1: 9.8 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | 4.0: 9.2 · 3.1: 8.1 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-05-30 | MITS-2026-0020 | CVE-2026-46242 | Linux kernel (incl. Proxmox VE) | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-46242.md) |
+| 2026-04-22 | MITS-2026-0019 | CVE-2026-31431 | Linux kernel (incl. Proxmox VE) | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-31431.md) |
 | 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | 3.1: 9.8 (CVE record / NVD) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
 | — | MITS-2026-0010 | Several (see advisory) | UISP (bundled nginx/OpenResty) | Not rated: not confirmed by Ubiquiti | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
 | — | MITS-2026-0016 | Several (see advisory) | MikroWisp (end-of-life PHP and Node.js) | Not rated: not confirmed by Mikrosystem | [view](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md) |
