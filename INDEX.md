@@ -26,6 +26,9 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | 4.0: 9.2 · 3.1: 9.8 (Google / NVD) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | 4.0: 9.2 · 3.1: 9.8 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | 4.0: 9.2 · 3.1: 8.1 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-09-05 | MITS-2026-0034 | CVE-2026-67276 | MikroTik RouterOS | 4.0: 9.2 · 3.1: 8.1 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67276.md) |
+| 2026-09-05 | MITS-2026-0035 | CVE-2026-67278 | MikroTik RouterOS | 4.0: 6.3 · 3.1: 9.1 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67278.md) |
+| 2026-09-05 | MITS-2026-0036 | CVE-2026-67281 | MikroTik RouterOS | 4.0: 8.7 · 3.1: 7.5 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67281.md) |
 | 2026-09-05 | MITS-2026-0022 | CVE-2026-86060 | MikroTik RouterOS | 4.0: 9.2 · 3.1: 9.8 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-86060.md) |
 | 2026-09-05 | MITS-2026-0021 | CVE-2026-67277 | MikroTik RouterOS | 4.0: 8.8 · 3.1: 8.2 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67277.md) |
 | 2026-09-05 | MITS-2026-0023 | CVE-2026-67279 | MikroTik RouterOS | 4.0: 6.9 · 3.1: 6.5 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67279.md) |
@@ -35,7 +38,7 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2026-05-23 | MITS-2026-0025 | CVE-2026-46300 | Linux kernel | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-46300.md) |
 | 2026-04-22 | MITS-2026-0019 | CVE-2026-31431 | Linux kernel (incl. Proxmox VE) | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-31431.md) |
 | 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | 3.1: 9.8 (CVE record / NVD) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
-| 2025-10-13 | MITS-2026-0028 | CVE-2025-39964 | Linux kernel | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2025-39964.md) |
+| 2025-10-13 | MITS-2026-0028 | CVE-2025-39964 | Linux kernel | 3.1: 7.8 (Linux) | [view](advisories/2026-11-28-CVE-2025-39964.md) |
 | 2025-09-05 | MITS-2026-0026 | CVE-2025-39682 | Linux kernel | 3.1: 9.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2025-39682.md) |
 | 2022-03-25 | MITS-2026-0030 | CVE-2022-0995 | Linux kernel | 3.1: 7.8 (CISA ADP / NVD) | [view](advisories/2026-11-28-CVE-2022-0995.md) |
 | 2022-03-03 | MITS-2026-0031 | CVE-2022-0492 | Linux kernel | 3.1: 7.8 (CISA ADP / NVD) | [view](advisories/2026-11-28-CVE-2022-0492.md) |
@@ -59,6 +62,7 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0022 [CVE-2026-86060](advisories/2026-11-28-CVE-2026-86060.md): MikroTik RouterOS, SSH privilege escalation via crafted username (4.0: 9.2)
 - MITS-2026-0026 [CVE-2025-39682](advisories/2026-11-28-CVE-2025-39682.md): Linux kernel TLS zero-length record handling (3.1: 9.8)
 - MITS-2026-0033 [CVE-2026-103406](advisories/2026-11-28-CVE-2026-103406.md): Juniper Session Smart Conductor/Router OS command injection (3.1: 9.8)
+- MITS-2026-0034 [CVE-2026-67276](advisories/2026-11-28-CVE-2026-67276.md): MikroTik RouterOS, SSH public-key authentication bypass (4.0: 9.2)
 ### High (7.0–8.9)
 - MITS-2026-0011 [CVE-2026-118899](advisories/2026-11-27-CVE-2026-118899.md): nginx, TLS 1.3 request body infinite loop (4.0: 8.7)
 - MITS-2026-0020 [CVE-2026-46242](advisories/2026-11-28-CVE-2026-46242.md): Linux kernel local privilege escalation via epoll ("Bad Epoll") (3.1: 7.8)
@@ -72,6 +76,7 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0030 [CVE-2022-0995](advisories/2026-11-28-CVE-2022-0995.md): Linux kernel watch_queue out-of-bounds write (3.1: 7.8)
 - MITS-2026-0031 [CVE-2022-0492](advisories/2026-11-28-CVE-2022-0492.md): Linux kernel cgroups v1 release_agent privilege escalation (3.1: 7.8)
 - MITS-2026-0032 [CVE-2018-14634](advisories/2026-11-28-CVE-2018-14634.md): Linux kernel create_elf_tables() integer overflow (3.0: 7.8)
+- MITS-2026-0036 [CVE-2026-67281](advisories/2026-11-28-CVE-2026-67281.md): MikroTik RouterOS, WebFig unauthenticated file read (4.0: 8.7)
 ### Medium (4.0–6.9)
 - MITS-2026-0012 [CVE-2026-125283](advisories/2026-11-27-CVE-2026-125283.md): nginx, alias with try_files buffer overflow (4.0: 6.9)
 - MITS-2026-0013 [CVE-2026-120967](advisories/2026-11-27-CVE-2026-120967.md): nginx, stream client-certificate bypass (4.0: 6.3)
@@ -79,6 +84,7 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0015 [CVE-2026-120993](advisories/2026-11-27-CVE-2026-120993.md): nginx, PROXY protocol v2 NULL dereference (4.0: 6.9)
 - MITS-2026-0006 [CVE-2026-132779](advisories/2026-11-26-CVE-2026-132779.md): nginx, TLS 1.3 early data CPU exhaustion (4.0: 6.9)
 - MITS-2026-0023 [CVE-2026-67279](advisories/2026-11-28-CVE-2026-67279.md): MikroTik RouterOS, SSH pre-authentication rekey bypass (4.0: 6.9)
+- MITS-2026-0035 [CVE-2026-67278](advisories/2026-11-28-CVE-2026-67278.md): MikroTik RouterOS, forged RSA signatures accepted (TLS/SSH) (4.0: 6.3)
 ### Low (0.1–3.9)
 - (none)
 ### Not rated (product advisories not confirmed by the vendor)

@@ -27,6 +27,9 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-09-05 | MITS-2026-0034 | CVE-2026-67276 | MikroTik RouterOS | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-67276.md) |
+| 2026-09-05 | MITS-2026-0035 | CVE-2026-67278 | MikroTik RouterOS | Medium (CVSS 4.0: 6.3) | [view](advisories/2026-11-28-CVE-2026-67278.md) |
+| 2026-09-05 | MITS-2026-0036 | CVE-2026-67281 | MikroTik RouterOS | High (CVSS 4.0: 8.7) | [view](advisories/2026-11-28-CVE-2026-67281.md) |
 | 2026-09-05 | MITS-2026-0022 | CVE-2026-86060 | MikroTik RouterOS | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-86060.md) |
 | 2026-09-05 | MITS-2026-0021 | CVE-2026-67277 | MikroTik RouterOS | High (CVSS 4.0: 8.8) | [view](advisories/2026-11-28-CVE-2026-67277.md) |
 | 2026-09-05 | MITS-2026-0023 | CVE-2026-67279 | MikroTik RouterOS | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-28-CVE-2026-67279.md) |
