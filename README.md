@@ -22,15 +22,25 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2026-11-18 | MITS-2026-0013 | CVE-2026-120967 | nginx | Medium (CVSS 4.0: 6.3) | [view](advisories/2026-11-27-CVE-2026-120967.md) |
 | 2026-11-18 | MITS-2026-0014 | CVE-2026-123640 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-27-CVE-2026-123640.md) |
 | 2026-11-18 | MITS-2026-0015 | CVE-2026-120993 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-27-CVE-2026-120993.md) |
+| 2026-11-05 | MITS-2026-0024 | CVE-2026-123158 | OpenSSH | High (CVSS 3.1: 8.1) | [view](advisories/2026-11-28-CVE-2026-123158.md) |
+| 2026-10-28 | MITS-2026-0033 | CVE-2026-103406 | Juniper Session Smart Conductor / Router | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2026-103406.md) |
 | 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
 | 2026-09-05 | MITS-2026-0022 | CVE-2026-86060 | MikroTik RouterOS | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-86060.md) |
 | 2026-09-05 | MITS-2026-0021 | CVE-2026-67277 | MikroTik RouterOS | High (CVSS 4.0: 8.8) | [view](advisories/2026-11-28-CVE-2026-67277.md) |
 | 2026-09-05 | MITS-2026-0023 | CVE-2026-67279 | MikroTik RouterOS | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-28-CVE-2026-67279.md) |
+| 2026-07-04 | MITS-2026-0029 | CVE-2026-53362 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-53362.md) |
+| 2026-06-25 | MITS-2026-0027 | CVE-2026-53266 | Linux kernel | High (CVSS 3.1: 8.8) | [view](advisories/2026-11-28-CVE-2026-53266.md) |
 | 2026-05-30 | MITS-2026-0020 | CVE-2026-46242 | Linux kernel (incl. Proxmox VE) | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-46242.md) |
+| 2026-05-23 | MITS-2026-0025 | CVE-2026-46300 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-46300.md) |
 | 2026-04-22 | MITS-2026-0019 | CVE-2026-31431 | Linux kernel (incl. Proxmox VE) | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-31431.md) |
 | 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
+| 2025-10-13 | MITS-2026-0028 | CVE-2025-39964 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2025-39964.md) |
+| 2025-09-05 | MITS-2026-0026 | CVE-2025-39682 | Linux kernel | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2025-39682.md) |
+| 2022-03-25 | MITS-2026-0030 | CVE-2022-0995 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2022-0995.md) |
+| 2022-03-03 | MITS-2026-0031 | CVE-2022-0492 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2022-0492.md) |
+| 2018-09-25 | MITS-2026-0032 | CVE-2018-14634 | Linux kernel | High (CVSS 3.0: 7.8) | [view](advisories/2026-11-28-CVE-2018-14634.md) |
 | — | MITS-2026-0010 | Several (see advisory) | UISP (bundled nginx/OpenResty) | Not rated: not confirmed by Ubiquiti | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
 | — | MITS-2026-0016 | Several (see advisory) | MikroWisp (end-of-life PHP and Node.js) | Not rated: not confirmed by Mikrosystem | [view](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md) |
 
