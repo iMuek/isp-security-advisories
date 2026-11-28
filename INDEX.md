@@ -45,6 +45,8 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0018 [CVE-2026-24061](advisories/2026-11-28-CVE-2026-24061.md): GNU InetUtils telnetd authentication bypass (3.1: 9.8)
 ### High (7.0–8.9)
 - MITS-2026-0011 [CVE-2026-118899](advisories/2026-11-27-CVE-2026-118899.md): nginx, TLS 1.3 request body infinite loop (4.0: 8.7)
+- MITS-2026-0020 [CVE-2026-46242](advisories/2026-11-28-CVE-2026-46242.md): Linux kernel local privilege escalation via epoll ("Bad Epoll") (3.1: 7.8)
+- MITS-2026-0019 [CVE-2026-31431](advisories/2026-11-28-CVE-2026-31431.md): Linux kernel local privilege escalation ("copy.fail") (3.1: 7.8)
 ### Medium (4.0–6.9)
 - MITS-2026-0012 [CVE-2026-125283](advisories/2026-11-27-CVE-2026-125283.md): nginx, alias with try_files buffer overflow (4.0: 6.9)
 - MITS-2026-0013 [CVE-2026-120967](advisories/2026-11-27-CVE-2026-120967.md): nginx, stream client-certificate bypass (4.0: 6.3)
