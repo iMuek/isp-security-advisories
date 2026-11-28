@@ -22,8 +22,10 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2026-11-18 | MITS-2026-0013 | CVE-2026-120967 | nginx | Medium (CVSS 4.0: 6.3) | [view](advisories/2026-11-27-CVE-2026-120967.md) |
 | 2026-11-18 | MITS-2026-0014 | CVE-2026-123640 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-27-CVE-2026-123640.md) |
 | 2026-11-18 | MITS-2026-0015 | CVE-2026-120993 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-27-CVE-2026-120993.md) |
+| 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
 | — | MITS-2026-0010 | Several (see advisory) | UISP (bundled nginx/OpenResty) | Not rated: not confirmed by Ubiquiti | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
 | — | MITS-2026-0016 | Several (see advisory) | MikroWisp (end-of-life PHP and Node.js) | Not rated: not confirmed by Mikrosystem | [view](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md) |
 

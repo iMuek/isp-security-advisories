@@ -21,8 +21,10 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2026-11-18 | MITS-2026-0013 | CVE-2026-120967 | nginx | 4.0: 6.3 · 3.1: 4.8 (F5) | [view](advisories/2026-11-27-CVE-2026-120967.md) |
 | 2026-11-18 | MITS-2026-0014 | CVE-2026-123640 | nginx | 4.0: 6.9 · 3.1: 5.3 (F5) | [view](advisories/2026-11-27-CVE-2026-123640.md) |
 | 2026-11-18 | MITS-2026-0015 | CVE-2026-120993 | nginx | 4.0: 6.9 · 3.1: 5.3 (F5) | [view](advisories/2026-11-27-CVE-2026-120993.md) |
+| 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | 4.0: 9.2 · 3.1: 9.8 (Google / NVD) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | 4.0: 9.2 · 3.1: 9.8 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | 4.0: 9.2 · 3.1: 8.1 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | 3.1: 9.8 (CVE record / NVD) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
 | — | MITS-2026-0010 | Several (see advisory) | UISP (bundled nginx/OpenResty) | Not rated: not confirmed by Ubiquiti | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
 | — | MITS-2026-0016 | Several (see advisory) | MikroWisp (end-of-life PHP and Node.js) | Not rated: not confirmed by Mikrosystem | [view](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md) |
 
@@ -37,6 +39,8 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0004 [CVE-2026-121810](advisories/2026-11-26-CVE-2026-121810.md): nginx, HTTP/3 use-after-free (4.0: 9.2)
 - MITS-2026-0005 [CVE-2026-113425](advisories/2026-11-26-CVE-2026-113425.md): nginx, mail proxy use-after-free (4.0: 9.2)
 - MITS-2026-0001 [CVE-2026-123007](advisories/2026-11-26-CVE-2026-123007.md): nginx (4.0: 9.2)
+- MITS-2026-0017 [CVE-2026-111497](advisories/2026-11-28-CVE-2026-111497.md): Brotli decoder out-of-bounds write, bundled in Node.js and other products (4.0: 9.2)
+- MITS-2026-0018 [CVE-2026-24061](advisories/2026-11-28-CVE-2026-24061.md): GNU InetUtils telnetd authentication bypass (3.1: 9.8)
 ### High (7.0–8.9)
 - MITS-2026-0011 [CVE-2026-118899](advisories/2026-11-27-CVE-2026-118899.md): nginx, TLS 1.3 request body infinite loop (4.0: 8.7)
 ### Medium (4.0–6.9)
