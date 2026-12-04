@@ -43,7 +43,7 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2022-03-25 | MITS-2026-0030 | CVE-2022-0995 | Linux kernel | 3.1: 7.8 (CISA ADP / NVD) | [view](advisories/2026-11-28-CVE-2022-0995.md) |
 | 2022-03-03 | MITS-2026-0031 | CVE-2022-0492 | Linux kernel | 3.1: 7.8 (CISA ADP / NVD) | [view](advisories/2026-11-28-CVE-2022-0492.md) |
 | 2018-09-25 | MITS-2026-0032 | CVE-2018-14634 | Linux kernel | 3.0: 7.8 (Red Hat / NVD) | [view](advisories/2026-11-28-CVE-2018-14634.md) |
-| — | MITS-2026-0010 | Several (see advisory) | UISP (bundled nginx/OpenResty) | Not rated: not confirmed by Ubiquiti | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
+| — | MITS-2026-0010 | Several (see advisory) | nginx / OpenResty (products that bundle them) | Not rated | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
 | — | MITS-2026-0016 | Several (see advisory) | MikroWisp (end-of-life PHP and Node.js) | Not rated: not confirmed by Mikrosystem | [view](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md) |
 
 ## By severity
@@ -88,7 +88,7 @@ Rating is based on the most recent CVSS version published by the source (current
 ### Low (0.1–3.9)
 - (none)
 ### Not rated (product advisories not confirmed by the vendor)
-- MITS-2026-0010 [UISP bundled nginx/OpenResty](advisories/2026-11-27-UISP-bundled-OpenResty.md): UISP, related to the November 2026 nginx CVEs; not confirmed by Ubiquiti
+- MITS-2026-0010 [nginx and OpenResty: November 2026 nginx CVEs](advisories/2026-11-27-UISP-bundled-OpenResty.md): products that bundle nginx or OpenResty may be affected, depending on the bundled version
 - MITS-2026-0016 [MikroWisp end-of-life PHP and Node.js](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md): MikroWisp, PHP 7.2 and Node.js 21 per its public installer; not confirmed by Mikrosystem
 
 Rating bands follow FIRST's CVSS qualitative severity scale. Scores are those of the source; we only map them to a band.

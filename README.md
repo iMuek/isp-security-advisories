@@ -44,7 +44,7 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2022-03-25 | MITS-2026-0030 | CVE-2022-0995 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2022-0995.md) |
 | 2022-03-03 | MITS-2026-0031 | CVE-2022-0492 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2022-0492.md) |
 | 2018-09-25 | MITS-2026-0032 | CVE-2018-14634 | Linux kernel | High (CVSS 3.0: 7.8) | [view](advisories/2026-11-28-CVE-2018-14634.md) |
-| — | MITS-2026-0010 | Several (see advisory) | UISP (bundled nginx/OpenResty) | Not rated: not confirmed by Ubiquiti | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
+| — | MITS-2026-0010 | Several (see advisory) | nginx / OpenResty (products that bundle them) | Not rated | [view](advisories/2026-11-27-UISP-bundled-OpenResty.md) |
 | — | MITS-2026-0016 | Several (see advisory) | MikroWisp (end-of-life PHP and Node.js) | Not rated: not confirmed by Mikrosystem | [view](advisories/2026-11-27-MikroWisp-end-of-life-PHP.md) |
 
 Dates shown are the official CVE publication dates (CVE record). index.csv also keeps our advisory date (date_utc).
