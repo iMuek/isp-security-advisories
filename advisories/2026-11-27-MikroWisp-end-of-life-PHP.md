@@ -12,9 +12,9 @@
 | **Node.js 21** | End of life since 2024-06-01 ([Node.js release schedule](https://github.com/nodejs/Release)). |
 | **Related PHP CVEs** | [CVE-2026-115560](2026-11-27-CVE-2026-115560.md): related (CVE record has no lower bound; PHP advisory: older unsupported releases may also be affected). · [CVE-2026-109618](2026-11-27-CVE-2026-109618.md) and [CVE-2026-109619](2026-11-27-CVE-2026-109619.md): unknown: PHP 7.x was not evaluated by the PHP Group. |
 | **Fixed versions** | None from the PHP project for PHP 7.2 or from the Node.js project for Node.js 21 (both end of life). Fixed PHP versions exist only in supported branches; see each linked advisory. Third-party: Sury `php7.2` 7.2.34-69 or later includes backports for the three related PHP CVEs (per its changelog). |
-| **Mikrosystem status** | Master IT Support contacted Mikrosystem about security issues in MikroWisp on 2026-10-27 (per Master IT Support). No Mikrosystem advisory or update about these versions is cited here. |
+| **Mikrosystem status** | No Mikrosystem advisory or update about these versions is cited here. |
 | **Recommended action** | Ask Mikrosystem for a MikroWisp release that runs on supported PHP and Node.js versions, and apply it when available. |
 | **Published (UTC)** | 2026-11-27 |
-| **Updated (UTC)** | 2026-11-28: installer link now as given in Mikrosystem's documentation (same file); added the PHP 7.2 backports listed in the Sury package changelog. |
+| **Updated (UTC)** | 2026-12-05: removed a statement about contact with Mikrosystem that we cannot document; earlier on 2026-11-28: installer link now as given in Mikrosystem's documentation (same file); added the PHP 7.2 backports listed in the Sury package changelog. |
 
 ISPs that need personalized or more advanced support: contact Master IT Support — info@masteritsupport.com · +1 833-648-7877
