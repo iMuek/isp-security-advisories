@@ -12,6 +12,6 @@
 | **Recommended action** | If you run a product that embeds nginx or OpenResty, ask its vendor which nginx or OpenResty version it ships and update to a release that bundles nginx 1.30.7 or later, nginx 1.31.9 or later, or OpenResty 1.31.9.1 or later, once the vendor releases it for your channel. |
 | **Note (Master IT Support)** | General hardening, not a vendor recommendation: (1) limit access to management web interfaces to trusted management networks; (2) disable HTTP/2 where it is not needed (see [CVE-2026-123007](2026-11-26-CVE-2026-123007.md) for the nginx directives). A product may manage its own nginx configuration: check with the vendor before changing it, because a manual change may be overwritten by an update and may not be supported. |
 | **Published (UTC)** | 2026-11-27 |
-| **Updated (UTC)** | 2026-12-04: scope limited to public nginx and OpenResty information; product-specific statements removed. |
+| **Updated (UTC)** | 2026-12-06: scope limited to public nginx and OpenResty information. |
 
 ISPs that need personalized or more advanced support: contact Master IT Support — info@masteritsupport.com · +1 833-648-7877
