@@ -79,5 +79,18 @@ Dates shown are the official CVE publication dates (CVE record). index.csv also 
 Customer data, our own or our customers' IP addresses or network details, credentials, raw logs, or full remediation guides. The only IP addresses published are the external addresses in the abuse list and the MikroTik block list.
 This information is general in nature and does not replace the vendor's advisory.
 
+## Releases and changes
+Each weekly batch is published as a release tagged `YYYY-Www`, with the SHA-256 of the files that change. See [CHANGELOG.md](CHANGELOG.md). To receive only releases: Watch > Custom > Releases.
+
+## Quick start
+1. Download the IPv4 list and its checksum from the raw links above.
+2. Compare the SHA-256 of the list with the `.sha256` file and with the release notes. If they differ, do not use it.
+3. Test on a lab device and start with any blocking rule disabled, as described in [mikrotik/README.md](mikrotik/README.md).
+
+## Reporting problems
+- **False positive in the abuse list or the block list:** use the "False positive" issue form. A person reads every report.
+- **Error in an advisory:** use the "Advisory error" issue form.
+- Never post your own IP addresses, device names, configurations or logs. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
 ## License
-This work is licensed under [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International).
+Data, advisories and documentation are licensed under [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International). Scripts (`.rsc`, `.sh`, `.py`, `.js` files) are licensed under the [MIT License](LICENSE-MIT).
