@@ -35,3 +35,8 @@ date_utc,id,cve,product,cvss_v4,cvss_v3,cvss_source,severity,advisory,cve_publis
 2026-11-28,MITS-2026-0034,CVE-2026-67276,MikroTik RouterOS,9.2,8.1,CERT Polska / NVD,Critical,advisories/2026-11-28-CVE-2026-67276.md,2026-09-05
 2026-11-28,MITS-2026-0035,CVE-2026-67278,MikroTik RouterOS,6.3,9.1,CERT Polska / NVD,Medium,advisories/2026-11-28-CVE-2026-67278.md,2026-09-05
 2026-11-28,MITS-2026-0036,CVE-2026-67281,MikroTik RouterOS,8.7,7.5,CERT Polska / NVD,High,advisories/2026-11-28-CVE-2026-67281.md,2026-09-05
+2026-12-06,MITS-2026-0040,CVE-2026-7273,Zyxel GS1900 switches,,8.8,Zyxel / NVD,High,advisories/2026-12-06-CVE-2026-7273.md,2026-06-16
+2026-12-06,MITS-2026-0041,CVE-2026-0322,Palo Alto Networks PAN-OS,8.6,7.2,Palo Alto Networks / NVD,High,advisories/2026-12-06-CVE-2026-0322.md,2026-10-14
+2026-12-06,MITS-2026-0042,CVE-2026-0300,Palo Alto Networks PAN-OS,9.3,9.8,Palo Alto Networks / NVD,Critical,advisories/2026-12-06-CVE-2026-0300.md,2026-05-06
+2026-12-06,MITS-2026-0043,CVE-2026-0257,Palo Alto Networks PAN-OS,7.8,9.1,Palo Alto Networks / NVD,High,advisories/2026-12-06-CVE-2026-0257.md,2026-05-13
+2026-12-06,MITS-2026-0044,CVE-2026-20045,Cisco Unified CM / Unity Connection,,8.2,Cisco / NVD,High,advisories/2026-12-06-CVE-2026-20045.md,2026-01-21

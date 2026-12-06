@@ -26,6 +26,7 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | 4.0: 9.2 · 3.1: 9.8 (Google / NVD) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | 4.0: 9.2 · 3.1: 9.8 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | 4.0: 9.2 · 3.1: 8.1 (PHP Group / NVD) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-10-14 | MITS-2026-0041 | CVE-2026-0322 | Palo Alto Networks PAN-OS | 4.0: 8.6 · 3.1: 7.2 (Palo Alto Networks / NVD) | [view](advisories/2026-12-06-CVE-2026-0322.md) |
 | 2026-09-05 | MITS-2026-0034 | CVE-2026-67276 | MikroTik RouterOS | 4.0: 9.2 · 3.1: 8.1 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67276.md) |
 | 2026-09-05 | MITS-2026-0035 | CVE-2026-67278 | MikroTik RouterOS | 4.0: 6.3 · 3.1: 9.1 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67278.md) |
 | 2026-09-05 | MITS-2026-0036 | CVE-2026-67281 | MikroTik RouterOS | 4.0: 8.7 · 3.1: 7.5 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67281.md) |
@@ -34,10 +35,14 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 | 2026-09-05 | MITS-2026-0023 | CVE-2026-67279 | MikroTik RouterOS | 4.0: 6.9 · 3.1: 6.5 (CERT Polska / NVD) | [view](advisories/2026-11-28-CVE-2026-67279.md) |
 | 2026-07-04 | MITS-2026-0029 | CVE-2026-53362 | Linux kernel | 3.1: 7.8 (Linux) | [view](advisories/2026-11-28-CVE-2026-53362.md) |
 | 2026-06-25 | MITS-2026-0027 | CVE-2026-53266 | Linux kernel | 3.1: 8.8 (Linux) | [view](advisories/2026-11-28-CVE-2026-53266.md) |
+| 2026-06-16 | MITS-2026-0040 | CVE-2026-7273 | Zyxel GS1900 switches | 3.1: 8.8 (Zyxel / NVD) | [view](advisories/2026-12-06-CVE-2026-7273.md) |
 | 2026-05-30 | MITS-2026-0020 | CVE-2026-46242 | Linux kernel (incl. Proxmox VE) | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-46242.md) |
 | 2026-05-23 | MITS-2026-0025 | CVE-2026-46300 | Linux kernel | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-46300.md) |
+| 2026-05-13 | MITS-2026-0043 | CVE-2026-0257 | Palo Alto Networks PAN-OS | 4.0: 7.8 · 3.1: 9.1 (Palo Alto Networks / NVD) | [view](advisories/2026-12-06-CVE-2026-0257.md) |
+| 2026-05-06 | MITS-2026-0042 | CVE-2026-0300 | Palo Alto Networks PAN-OS | 4.0: 9.3 · 3.1: 9.8 (Palo Alto Networks / NVD) | [view](advisories/2026-12-06-CVE-2026-0300.md) |
 | 2026-04-22 | MITS-2026-0019 | CVE-2026-31431 | Linux kernel (incl. Proxmox VE) | 3.1: 7.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2026-31431.md) |
 | 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | 3.1: 9.8 (CVE record / NVD) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
+| 2026-01-21 | MITS-2026-0044 | CVE-2026-20045 | Cisco Unified CM / Unity Connection | 3.1: 8.2 (Cisco / NVD) | [view](advisories/2026-12-06-CVE-2026-20045.md) |
 | 2025-10-13 | MITS-2026-0028 | CVE-2025-39964 | Linux kernel | 3.1: 7.8 (Linux) | [view](advisories/2026-11-28-CVE-2025-39964.md) |
 | 2025-09-05 | MITS-2026-0026 | CVE-2025-39682 | Linux kernel | 3.1: 9.8 (Linux / NVD) | [view](advisories/2026-11-28-CVE-2025-39682.md) |
 | 2022-03-25 | MITS-2026-0030 | CVE-2022-0995 | Linux kernel | 3.1: 7.8 (CISA ADP / NVD) | [view](advisories/2026-11-28-CVE-2022-0995.md) |
@@ -63,6 +68,7 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0026 [CVE-2025-39682](advisories/2026-11-28-CVE-2025-39682.md): Linux kernel TLS zero-length record handling (3.1: 9.8)
 - MITS-2026-0033 [CVE-2026-103406](advisories/2026-11-28-CVE-2026-103406.md): Juniper Session Smart Conductor/Router OS command injection (3.1: 9.8)
 - MITS-2026-0034 [CVE-2026-67276](advisories/2026-11-28-CVE-2026-67276.md): MikroTik RouterOS, SSH public-key authentication bypass (4.0: 9.2)
+- MITS-2026-0042 [CVE-2026-0300](advisories/2026-12-06-CVE-2026-0300.md): Palo Alto Networks PAN-OS, User-ID Authentication Portal buffer overflow (4.0: 9.3)
 ### High (7.0–8.9)
 - MITS-2026-0011 [CVE-2026-118899](advisories/2026-11-27-CVE-2026-118899.md): nginx, TLS 1.3 request body infinite loop (4.0: 8.7)
 - MITS-2026-0020 [CVE-2026-46242](advisories/2026-11-28-CVE-2026-46242.md): Linux kernel local privilege escalation via epoll ("Bad Epoll") (3.1: 7.8)
@@ -77,6 +83,10 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0031 [CVE-2022-0492](advisories/2026-11-28-CVE-2022-0492.md): Linux kernel cgroups v1 release_agent privilege escalation (3.1: 7.8)
 - MITS-2026-0032 [CVE-2018-14634](advisories/2026-11-28-CVE-2018-14634.md): Linux kernel create_elf_tables() integer overflow (3.0: 7.8)
 - MITS-2026-0036 [CVE-2026-67281](advisories/2026-11-28-CVE-2026-67281.md): MikroTik RouterOS, WebFig unauthenticated file read (4.0: 8.7)
+- MITS-2026-0040 [CVE-2026-7273](advisories/2026-12-06-CVE-2026-7273.md): Zyxel GS1900 switches, GS1900 switch CGI stack overflow (3.1: 8.8)
+- MITS-2026-0041 [CVE-2026-0322](advisories/2026-12-06-CVE-2026-0322.md): Palo Alto Networks PAN-OS, management interface authenticated RCE (4.0: 8.6)
+- MITS-2026-0043 [CVE-2026-0257](advisories/2026-12-06-CVE-2026-0257.md): Palo Alto Networks PAN-OS, GlobalProtect authentication bypass (4.0: 7.8)
+- MITS-2026-0044 [CVE-2026-20045](advisories/2026-12-06-CVE-2026-20045.md): Cisco Unified CM / Unity Connection, Unified Communications unauthenticated RCE (3.1: 8.2)
 ### Medium (4.0–6.9)
 - MITS-2026-0012 [CVE-2026-125283](advisories/2026-11-27-CVE-2026-125283.md): nginx, alias with try_files buffer overflow (4.0: 6.9)
 - MITS-2026-0013 [CVE-2026-120967](advisories/2026-11-27-CVE-2026-120967.md): nginx, stream client-certificate bypass (4.0: 6.3)
