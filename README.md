@@ -10,6 +10,7 @@ Security information for Internet Service Providers (ISPs), in three parts:
 ## Latest
 | CVE published | ID | CVE | Product | Severity | Advisory |
 |---|---|---|---|---|---|
+| 2026-12-01 | MITS-2026-0047 | Several (see advisory) | Zyxel GS1200v3 switches | High (CVSS 3.1: 8.8) | [view](advisories/2026-12-07-Zyxel-GS1200v3-multiple-vulnerabilities.md) |
 | 2026-11-23 | MITS-2026-0006 | CVE-2026-132779 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-26-CVE-2026-132779.md) |
 | 2026-11-19 | MITS-2026-0009 | CVE-2026-115560 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-115560.md) |
 | 2026-11-18 | MITS-2026-0001 | CVE-2026-123007 | nginx | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-26-CVE-2026-123007.md) |

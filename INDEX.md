@@ -9,6 +9,7 @@ File naming: `advisories/YYYY-MM-DD-<CVE>.md` (advisory date, UTC). An advisory 
 ## By CVE publication date (newest first)
 | CVE published | ID | CVE | Product | Severity (CVSS, source) | Advisory |
 |---|---|---|---|---|---|
+| 2026-12-01 | MITS-2026-0047 | Several (see advisory): CVE-2026-109099 to CVE-2026-109104 | Zyxel GS1200v3 switches | High (highest CVSS 3.1: 8.8, Zyxel) | [view](advisories/2026-12-07-Zyxel-GS1200v3-multiple-vulnerabilities.md) |
 | 2026-11-23 | MITS-2026-0006 | CVE-2026-132779 | nginx | 4.0: 6.9 · 3.1: 5.3 (F5) | [view](advisories/2026-11-26-CVE-2026-132779.md) |
 | 2026-11-19 | MITS-2026-0009 | CVE-2026-115560 | PHP | 4.0: 9.2 (PHP Group) | [view](advisories/2026-11-27-CVE-2026-115560.md) |
 | 2026-11-18 | MITS-2026-0001 | CVE-2026-123007 | nginx | 4.0: 9.2 · 3.1: 8.1 (F5) | [view](advisories/2026-11-26-CVE-2026-123007.md) |
@@ -87,6 +88,8 @@ Rating is based on the most recent CVSS version published by the source (current
 - MITS-2026-0041 [CVE-2026-0322](advisories/2026-12-06-CVE-2026-0322.md): Palo Alto Networks PAN-OS, management interface authenticated RCE (4.0: 8.6)
 - MITS-2026-0043 [CVE-2026-0257](advisories/2026-12-06-CVE-2026-0257.md): Palo Alto Networks PAN-OS, GlobalProtect authentication bypass (4.0: 7.8)
 - MITS-2026-0044 [CVE-2026-20045](advisories/2026-12-06-CVE-2026-20045.md): Cisco Unified CM / Unity Connection, Unified Communications unauthenticated RCE (3.1: 8.2)
+- MITS-2026-0047 [CVE-2026-109099 to CVE-2026-109104](advisories/2026-12-07-Zyxel-GS1200v3-multiple-vulnerabilities.md): Zyxel GS1200v3 switches, logon CGI buffer overflow and five more (3.1: 8.8)
+
 ### Medium (4.0–6.9)
 - MITS-2026-0012 [CVE-2026-125283](advisories/2026-11-27-CVE-2026-125283.md): nginx, alias with try_files buffer overflow (4.0: 6.9)
 - MITS-2026-0013 [CVE-2026-120967](advisories/2026-11-27-CVE-2026-120967.md): nginx, stream client-certificate bypass (4.0: 6.3)
