@@ -46,18 +46,28 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2026-09-05 | MITS-2026-0021 | CVE-2026-67277 | MikroTik RouterOS | High (CVSS 4.0: 8.8) | [view](advisories/2026-11-28-CVE-2026-67277.md) |
 | 2026-09-05 | MITS-2026-0023 | CVE-2026-67279 | MikroTik RouterOS | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-28-CVE-2026-67279.md) |
 | 2026-08-19 | MITS-2026-0049 | CVE-2026-20320 | Cisco BroadWorks | High (CVSS 3.1: 7.5) | [view](advisories/2026-12-07-CVE-2026-20320.md) |
+| 2026-08-11 | MITS-2026-0061 | CVE-2026-20349 | Cisco Secure Firewall ASA and FTD | High (CVSS 3.1: 8.6) | [view](advisories/2026-12-08-CVE-2026-20349.md) |
+| 2026-07-29 | MITS-2026-0062 | CVE-2026-20316 | Cisco Secure Firewall Management Center | Medium (CVSS 3.1: 5.3) | [view](advisories/2026-12-08-CVE-2026-20316.md) |
 | 2026-07-04 | MITS-2026-0029 | CVE-2026-53362 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-53362.md) |
 | 2026-06-25 | MITS-2026-0027 | CVE-2026-53266 | Linux kernel | High (CVSS 3.1: 8.8) | [view](advisories/2026-11-28-CVE-2026-53266.md) |
 | 2026-06-16 | MITS-2026-0040 | CVE-2026-7273 | Zyxel GS1900 switches | High (CVSS 3.1: 8.8) | [view](advisories/2026-12-06-CVE-2026-7273.md) |
+| 2026-06-15 | MITS-2026-0064 | CVE-2026-20262 | Cisco Catalyst SD-WAN Manager | Medium (CVSS 3.1: 6.5) | [view](advisories/2026-12-08-CVE-2026-20262.md) |
+| 2026-06-09 | MITS-2026-0069 | CVE-2026-25089 | Fortinet FortiSandbox | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-08-CVE-2026-25089.md) |
+| 2026-06-09 | MITS-2026-0070 | CVE-2026-10520 | Ivanti Sentry | Critical (CVSS 3.1: 10.0) | [view](advisories/2026-12-08-CVE-2026-10520.md) |
+| 2026-06-04 | MITS-2026-0065 | CVE-2026-20245 | Cisco Catalyst SD-WAN Controller, Manager and Validator | High (CVSS 3.1: 7.8) | [view](advisories/2026-12-08-CVE-2026-20245.md) |
+| 2026-06-03 | MITS-2026-0063 | CVE-2026-20230 | Cisco Unified Communications Manager | High (CVSS 3.1: 8.6) | [view](advisories/2026-12-08-CVE-2026-20230.md) |
 | 2026-05-30 | MITS-2026-0020 | CVE-2026-46242 | Linux kernel (incl. Proxmox VE) | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-46242.md) |
 | 2026-05-23 | MITS-2026-0025 | CVE-2026-46300 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-46300.md) |
 | 2026-05-13 | MITS-2026-0043 | CVE-2026-0257 | Palo Alto Networks PAN-OS | High (CVSS 4.0: 7.8) | [view](advisories/2026-12-06-CVE-2026-0257.md) |
 | 2026-05-06 | MITS-2026-0042 | CVE-2026-0300 | Palo Alto Networks PAN-OS | Critical (CVSS 4.0: 9.3) | [view](advisories/2026-12-06-CVE-2026-0300.md) |
 | 2026-04-22 | MITS-2026-0019 | CVE-2026-31431 | Linux kernel (incl. Proxmox VE) | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-31431.md) |
 | 2026-04-14 | MITS-2026-0058 | CVE-2025-61624 | Fortinet FortiOS and related products | Medium (CVSS 3.1: 6.0) | [view](advisories/2026-12-07-CVE-2025-61624.md) |
+| 2026-04-14 | MITS-2026-0068 | CVE-2026-39808 | Fortinet FortiSandbox | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-08-CVE-2026-39808.md) |
 | 2026-03-04 | MITS-2026-0055 | CVE-2026-20079 | Cisco Secure Firewall Management Center | Critical (CVSS 3.1: 10.0) | [view](advisories/2026-12-07-CVE-2026-20079.md) |
+| 2026-02-10 | MITS-2026-0067 | CVE-2025-68686 | Fortinet FortiOS | Medium (CVSS 3.1: 5.9) | [view](advisories/2026-12-08-CVE-2025-68686.md) |
 | 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
 | 2026-01-21 | MITS-2026-0044 | CVE-2026-20045 | Cisco Unified CM / Unity Connection | High (CVSS 3.1: 8.2) | [view](advisories/2026-12-06-CVE-2026-20045.md) |
+| 2026-01-13 | MITS-2026-0066 | CVE-2025-25249 | Fortinet FortiOS and FortiSwitchManager | High (CVSS 3.1: 8.1) | [view](advisories/2026-12-08-CVE-2025-25249.md) |
 | 2025-10-13 | MITS-2026-0028 | CVE-2025-39964 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2025-39964.md) |
 | 2025-09-05 | MITS-2026-0026 | CVE-2025-39682 | Linux kernel | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2025-39682.md) |
 | 2022-03-25 | MITS-2026-0030 | CVE-2022-0995 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2022-0995.md) |

@@ -54,3 +54,13 @@ date_utc,id,cve,product,cvss_v4,cvss_v3,cvss_source,severity,advisory,cve_publis
 2026-12-07,MITS-2026-0058,CVE-2025-61624,Fortinet FortiOS and related products,,6.0,Fortinet,Medium,advisories/2026-12-07-CVE-2025-61624.md,2026-04-14
 2026-12-07,MITS-2026-0059,CVE-2026-104286,Fortinet FortiMail,,9.8,Fortinet,Critical,advisories/2026-12-07-CVE-2026-104286.md,2026-10-01
 2026-12-07,MITS-2026-0060,CVE-2026-94127,F5 BIG-IP APM,,9.8,F5,Critical,advisories/2026-12-07-CVE-2026-94127.md,2026-09-22
+2026-12-08,MITS-2026-0061,CVE-2026-20349,Cisco Secure Firewall ASA and FTD,,8.6,Cisco,High,advisories/2026-12-08-CVE-2026-20349.md,2026-08-11
+2026-12-08,MITS-2026-0062,CVE-2026-20316,Cisco Secure Firewall Management Center,,5.3,Cisco,Medium,advisories/2026-12-08-CVE-2026-20316.md,2026-07-29
+2026-12-08,MITS-2026-0063,CVE-2026-20230,Cisco Unified Communications Manager,,8.6,Cisco,High,advisories/2026-12-08-CVE-2026-20230.md,2026-06-03
+2026-12-08,MITS-2026-0064,CVE-2026-20262,Cisco Catalyst SD-WAN Manager,,6.5,Cisco,Medium,advisories/2026-12-08-CVE-2026-20262.md,2026-06-15
+2026-12-08,MITS-2026-0065,CVE-2026-20245,"Cisco Catalyst SD-WAN Controller, Manager and Validator",,7.8,Cisco,High,advisories/2026-12-08-CVE-2026-20245.md,2026-06-04
+2026-12-08,MITS-2026-0066,CVE-2025-25249,Fortinet FortiOS and FortiSwitchManager,,8.1,Fortinet,High,advisories/2026-12-08-CVE-2025-25249.md,2026-01-13
+2026-12-08,MITS-2026-0067,CVE-2025-68686,Fortinet FortiOS,,5.9,Fortinet,Medium,advisories/2026-12-08-CVE-2025-68686.md,2026-02-10
+2026-12-08,MITS-2026-0068,CVE-2026-39808,Fortinet FortiSandbox,,9.8,Fortinet,Critical,advisories/2026-12-08-CVE-2026-39808.md,2026-04-14
+2026-12-08,MITS-2026-0069,CVE-2026-25089,Fortinet FortiSandbox,,9.8,Fortinet,Critical,advisories/2026-12-08-CVE-2026-25089.md,2026-06-09
+2026-12-08,MITS-2026-0070,CVE-2026-10520,Ivanti Sentry,,10.0,Ivanti,Critical,advisories/2026-12-08-CVE-2026-10520.md,2026-06-09
