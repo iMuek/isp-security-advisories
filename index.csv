@@ -41,3 +41,16 @@ date_utc,id,cve,product,cvss_v4,cvss_v3,cvss_source,severity,advisory,cve_publis
 2026-12-06,MITS-2026-0043,CVE-2026-0257,Palo Alto Networks PAN-OS,7.8,9.1,Palo Alto Networks / NVD,High,advisories/2026-12-06-CVE-2026-0257.md,2026-05-13
 2026-12-06,MITS-2026-0044,CVE-2026-20045,Cisco Unified CM / Unity Connection,,8.2,Cisco / NVD,High,advisories/2026-12-06-CVE-2026-20045.md,2026-01-21
 2026-12-07,MITS-2026-0047,Several (see advisory),Zyxel GS1200v3 switches,,8.8,Zyxel,High,advisories/2026-12-07-Zyxel-GS1200v3-multiple-vulnerabilities.md,2026-12-01
+2026-12-07,MITS-2026-0048,CVE-2026-76466,Cisco Expressway Series,,9.8,Cisco,Critical,advisories/2026-12-07-CVE-2026-76466.md,2026-10-21
+2026-12-07,MITS-2026-0049,CVE-2026-20320,Cisco BroadWorks,,7.5,Cisco,High,advisories/2026-12-07-CVE-2026-20320.md,2026-08-19
+2026-12-07,MITS-2026-0050,CVE-2026-76418,Cisco Secure Firewall ASA and FTD,,8.6,Cisco,High,advisories/2026-12-07-CVE-2026-76418.md,2026-10-28
+2026-12-07,MITS-2026-0051,CVE-2026-76519,Cisco Secure Email Gateway,,9.8,Cisco,Critical,advisories/2026-12-07-CVE-2026-76519.md,2026-10-14
+2026-12-07,MITS-2026-0052,CVE-2026-76461,Cisco Secure Email Gateway,,9.8,Cisco,Critical,advisories/2026-12-07-CVE-2026-76461.md,2026-09-14
+2026-12-07,MITS-2026-0053,CVE-2026-76504,Cisco Catalyst SD-WAN Manager,,9.8,Cisco,Critical,advisories/2026-12-07-CVE-2026-76504.md,2026-09-30
+2026-12-07,MITS-2026-0054,CVE-2026-76460,Cisco Identity Services Engine,,10.0,Cisco,Critical,advisories/2026-12-07-CVE-2026-76460.md,2026-09-16
+2026-12-07,MITS-2026-0055,CVE-2026-20079,Cisco Secure Firewall Management Center,,10.0,Cisco,Critical,advisories/2026-12-07-CVE-2026-20079.md,2026-03-04
+2026-12-07,MITS-2026-0056,CVE-2026-104935,Ivanti Connect Secure,,8.6,Ivanti,High,advisories/2026-12-07-CVE-2026-104935.md,2026-10-13
+2026-12-07,MITS-2026-0057,CVE-2026-118527,Ivanti Connect Secure,,4.3,Ivanti,Medium,advisories/2026-12-07-CVE-2026-118527.md,2026-11-03
+2026-12-07,MITS-2026-0058,CVE-2025-61624,Fortinet FortiOS and related products,,6.0,Fortinet,Medium,advisories/2026-12-07-CVE-2025-61624.md,2026-04-14
+2026-12-07,MITS-2026-0059,CVE-2026-104286,Fortinet FortiMail,,9.8,Fortinet,Critical,advisories/2026-12-07-CVE-2026-104286.md,2026-10-01
+2026-12-07,MITS-2026-0060,CVE-2026-94127,F5 BIG-IP APM,,9.8,F5,Critical,advisories/2026-12-07-CVE-2026-94127.md,2026-09-22

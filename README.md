@@ -24,17 +24,28 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2026-11-18 | MITS-2026-0014 | CVE-2026-123640 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-27-CVE-2026-123640.md) |
 | 2026-11-18 | MITS-2026-0015 | CVE-2026-120993 | nginx | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-27-CVE-2026-120993.md) |
 | 2026-11-05 | MITS-2026-0024 | CVE-2026-123158 | OpenSSH | High (CVSS 3.1: 8.1) | [view](advisories/2026-11-28-CVE-2026-123158.md) |
+| 2026-11-03 | MITS-2026-0057 | CVE-2026-118527 | Ivanti Connect Secure | Medium (CVSS 3.1: 4.3) | [view](advisories/2026-12-07-CVE-2026-118527.md) |
 | 2026-10-28 | MITS-2026-0033 | CVE-2026-103406 | Juniper Session Smart Conductor / Router | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2026-103406.md) |
+| 2026-10-28 | MITS-2026-0050 | CVE-2026-76418 | Cisco Secure Firewall ASA and FTD | High (CVSS 3.1: 8.6) | [view](advisories/2026-12-07-CVE-2026-76418.md) |
 | 2026-10-22 | MITS-2026-0017 | CVE-2026-111497 | Brotli / Node.js | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-111497.md) |
 | 2026-10-21 | MITS-2026-0007 | CVE-2026-109618 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109618.md) |
 | 2026-10-21 | MITS-2026-0008 | CVE-2026-109619 | PHP | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-27-CVE-2026-109619.md) |
+| 2026-10-21 | MITS-2026-0048 | CVE-2026-76466 | Cisco Expressway Series | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-07-CVE-2026-76466.md) |
 | 2026-10-14 | MITS-2026-0041 | CVE-2026-0322 | Palo Alto Networks PAN-OS | High (CVSS 4.0: 8.6) | [view](advisories/2026-12-06-CVE-2026-0322.md) |
+| 2026-10-14 | MITS-2026-0051 | CVE-2026-76519 | Cisco Secure Email Gateway | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-07-CVE-2026-76519.md) |
+| 2026-10-13 | MITS-2026-0056 | CVE-2026-104935 | Ivanti Connect Secure | High (CVSS 3.1: 8.6) | [view](advisories/2026-12-07-CVE-2026-104935.md) |
+| 2026-10-01 | MITS-2026-0059 | CVE-2026-104286 | Fortinet FortiMail | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-07-CVE-2026-104286.md) |
+| 2026-09-30 | MITS-2026-0053 | CVE-2026-76504 | Cisco Catalyst SD-WAN Manager | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-07-CVE-2026-76504.md) |
+| 2026-09-22 | MITS-2026-0060 | CVE-2026-94127 | F5 BIG-IP APM | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-07-CVE-2026-94127.md) |
+| 2026-09-16 | MITS-2026-0054 | CVE-2026-76460 | Cisco Identity Services Engine | Critical (CVSS 3.1: 10.0) | [view](advisories/2026-12-07-CVE-2026-76460.md) |
+| 2026-09-14 | MITS-2026-0052 | CVE-2026-76461 | Cisco Secure Email Gateway | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-12-07-CVE-2026-76461.md) |
 | 2026-09-05 | MITS-2026-0034 | CVE-2026-67276 | MikroTik RouterOS | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-67276.md) |
 | 2026-09-05 | MITS-2026-0035 | CVE-2026-67278 | MikroTik RouterOS | Medium (CVSS 4.0: 6.3) | [view](advisories/2026-11-28-CVE-2026-67278.md) |
 | 2026-09-05 | MITS-2026-0036 | CVE-2026-67281 | MikroTik RouterOS | High (CVSS 4.0: 8.7) | [view](advisories/2026-11-28-CVE-2026-67281.md) |
 | 2026-09-05 | MITS-2026-0022 | CVE-2026-86060 | MikroTik RouterOS | Critical (CVSS 4.0: 9.2) | [view](advisories/2026-11-28-CVE-2026-86060.md) |
 | 2026-09-05 | MITS-2026-0021 | CVE-2026-67277 | MikroTik RouterOS | High (CVSS 4.0: 8.8) | [view](advisories/2026-11-28-CVE-2026-67277.md) |
 | 2026-09-05 | MITS-2026-0023 | CVE-2026-67279 | MikroTik RouterOS | Medium (CVSS 4.0: 6.9) | [view](advisories/2026-11-28-CVE-2026-67279.md) |
+| 2026-08-19 | MITS-2026-0049 | CVE-2026-20320 | Cisco BroadWorks | High (CVSS 3.1: 7.5) | [view](advisories/2026-12-07-CVE-2026-20320.md) |
 | 2026-07-04 | MITS-2026-0029 | CVE-2026-53362 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-53362.md) |
 | 2026-06-25 | MITS-2026-0027 | CVE-2026-53266 | Linux kernel | High (CVSS 3.1: 8.8) | [view](advisories/2026-11-28-CVE-2026-53266.md) |
 | 2026-06-16 | MITS-2026-0040 | CVE-2026-7273 | Zyxel GS1900 switches | High (CVSS 3.1: 8.8) | [view](advisories/2026-12-06-CVE-2026-7273.md) |
@@ -43,6 +54,8 @@ Security information for Internet Service Providers (ISPs), in three parts:
 | 2026-05-13 | MITS-2026-0043 | CVE-2026-0257 | Palo Alto Networks PAN-OS | High (CVSS 4.0: 7.8) | [view](advisories/2026-12-06-CVE-2026-0257.md) |
 | 2026-05-06 | MITS-2026-0042 | CVE-2026-0300 | Palo Alto Networks PAN-OS | Critical (CVSS 4.0: 9.3) | [view](advisories/2026-12-06-CVE-2026-0300.md) |
 | 2026-04-22 | MITS-2026-0019 | CVE-2026-31431 | Linux kernel (incl. Proxmox VE) | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2026-31431.md) |
+| 2026-04-14 | MITS-2026-0058 | CVE-2025-61624 | Fortinet FortiOS and related products | Medium (CVSS 3.1: 6.0) | [view](advisories/2026-12-07-CVE-2025-61624.md) |
+| 2026-03-04 | MITS-2026-0055 | CVE-2026-20079 | Cisco Secure Firewall Management Center | Critical (CVSS 3.1: 10.0) | [view](advisories/2026-12-07-CVE-2026-20079.md) |
 | 2026-01-21 | MITS-2026-0018 | CVE-2026-24061 | GNU InetUtils telnetd | Critical (CVSS 3.1: 9.8) | [view](advisories/2026-11-28-CVE-2026-24061.md) |
 | 2026-01-21 | MITS-2026-0044 | CVE-2026-20045 | Cisco Unified CM / Unity Connection | High (CVSS 3.1: 8.2) | [view](advisories/2026-12-06-CVE-2026-20045.md) |
 | 2025-10-13 | MITS-2026-0028 | CVE-2025-39964 | Linux kernel | High (CVSS 3.1: 7.8) | [view](advisories/2026-11-28-CVE-2025-39964.md) |
