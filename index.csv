@@ -64,3 +64,50 @@ date_utc,id,cve,product,cvss_v4,cvss_v3,cvss_source,severity,advisory,cve_publis
 2026-12-08,MITS-2026-0068,CVE-2026-39808,Fortinet FortiSandbox,,9.8,Fortinet,Critical,advisories/2026-12-08-CVE-2026-39808.md,2026-04-14
 2026-12-08,MITS-2026-0069,CVE-2026-25089,Fortinet FortiSandbox,,9.8,Fortinet,Critical,advisories/2026-12-08-CVE-2026-25089.md,2026-06-09
 2026-12-08,MITS-2026-0070,CVE-2026-10520,Ivanti Sentry,,10.0,Ivanti,Critical,advisories/2026-12-08-CVE-2026-10520.md,2026-06-09
+2026-12-10,MITS-2026-0071,CVE-2026-147577,Fortinet FortiAnalyzer and FortiManager,,9.6,Fortinet,Critical,advisories/2026-12-10-CVE-2026-147577.md,2026-12-09
+2026-12-10,MITS-2026-0072,CVE-2026-24858,Fortinet Multiple Products,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2026-24858.md,2026-01-27
+2026-12-10,MITS-2026-0073,CVE-2026-35616,Fortinet FortiClient EMS,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2026-35616.md,2026-04-04
+2026-12-10,MITS-2026-0074,CVE-2026-21643,Fortinet FortiClient EMS,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2026-21643.md,2026-02-06
+2026-12-10,MITS-2026-0075,CVE-2025-59718,Fortinet Multiple Products,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2025-59718.md,2025-12-09
+2026-12-10,MITS-2026-0076,CVE-2025-64446,Fortinet FortiWeb,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2025-64446.md,2025-11-14
+2026-12-10,MITS-2026-0077,CVE-2025-58034,Fortinet FortiWeb,,7.2,Fortinet,High,advisories/2026-12-10-CVE-2025-58034.md,2025-11-18
+2026-12-10,MITS-2026-0078,CVE-2025-25257,Fortinet FortiWeb,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2025-25257.md,2025-07-17
+2026-12-10,MITS-2026-0079,CVE-2025-32756,Fortinet Multiple Products,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2025-32756.md,2025-05-13
+2026-12-10,MITS-2026-0080,CVE-2024-55591,Fortinet FortiOS and FortiProxy,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2024-55591.md,2025-01-14
+2026-12-10,MITS-2026-0081,CVE-2024-47575,Fortinet FortiManager,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2024-47575.md,2024-10-23
+2026-12-10,MITS-2026-0082,CVE-2024-23113,Fortinet Multiple Products,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2024-23113.md,2024-02-15
+2026-12-10,MITS-2026-0083,CVE-2023-48788,Fortinet FortiClient EMS,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2023-48788.md,2024-03-12
+2026-12-10,MITS-2026-0084,CVE-2024-21762,Fortinet FortiOS,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2024-21762.md,2024-02-09
+2026-12-10,MITS-2026-0085,CVE-2023-27997,Fortinet FortiOS and FortiProxy SSL-VPN,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2023-27997.md,2023-06-13
+2026-12-10,MITS-2026-0086,CVE-2022-41328,Fortinet FortiOS,,6.7,Fortinet,Medium,advisories/2026-12-10-CVE-2022-41328.md,2023-03-07
+2026-12-10,MITS-2026-0087,CVE-2022-42475,Fortinet FortiOS,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2022-42475.md,2023-01-02
+2026-12-10,MITS-2026-0088,CVE-2018-13382,Fortinet FortiOS and FortiProxy,,9.1,Fortinet,Critical,advisories/2026-12-10-CVE-2018-13382.md,2019-06-04
+2026-12-10,MITS-2026-0089,CVE-2018-13379,Fortinet FortiOS,,9.1,Fortinet,Critical,advisories/2026-12-10-CVE-2018-13379.md,2019-06-04
+2026-12-10,MITS-2026-0090,CVE-2020-12812,Fortinet FortiOS,,5.3,Fortinet,Medium,advisories/2026-12-10-CVE-2020-12812.md,2020-07-24
+2026-12-10,MITS-2026-0091,CVE-2018-13374,Fortinet FortiOS and FortiADC,,4.3,Fortinet,Medium,advisories/2026-12-10-CVE-2018-13374.md,2019-01-22
+2026-12-10,MITS-2026-0092,CVE-2022-40684,Fortinet Multiple Products,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2022-40684.md,2022-10-18
+2026-12-10,MITS-2026-0093,CVE-2019-5591,Fortinet FortiOS,,5.1,Fortinet,Medium,advisories/2026-12-10-CVE-2019-5591.md,2020-08-14
+2026-12-10,MITS-2026-0094,CVE-2026-19868,SonicWall SonicOS SSLVPN,,7.1,SonicWall,High,advisories/2026-12-10-CVE-2026-19868.md,2026-11-06
+2026-12-10,MITS-2026-0095,CVE-2026-83548,SonicWall SMA1000 Appliances,,10.0,SonicWall,Critical,advisories/2026-12-10-CVE-2026-83548.md,2026-09-01
+2026-12-10,MITS-2026-0096,CVE-2026-83549,SonicWall SMA1000 Appliances,,7.8,SonicWall,High,advisories/2026-12-10-CVE-2026-83549.md,2026-09-01
+2026-12-10,MITS-2026-0097,CVE-2026-15409,SonicWall SMA1000 Appliances,,10.0,SonicWall,Critical,advisories/2026-12-10-CVE-2026-15409.md,2026-07-14
+2026-12-10,MITS-2026-0098,CVE-2026-15410,SonicWall SMA1000 Appliances,,7.2,SonicWall,High,advisories/2026-12-10-CVE-2026-15410.md,2026-07-14
+2026-12-10,MITS-2026-0099,CVE-2025-40602,SonicWall SMA1000 appliance,,6.6,SonicWall,Medium,advisories/2026-12-10-CVE-2025-40602.md,2025-12-17
+2026-12-10,MITS-2026-0100,CVE-2019-7481,SonicWall SMA100,,7.5,SonicWall,High,advisories/2026-12-10-CVE-2019-7481.md,2019-12-17
+2026-12-10,MITS-2026-0101,CVE-2019-7483,SonicWall SMA100,,7.5,SonicWall,High,advisories/2026-12-10-CVE-2019-7483.md,2019-12-17
+2026-12-10,MITS-2026-0102,CVE-2020-5135,SonicWall SonicOS,,9.4,SonicWall,Critical,advisories/2026-12-10-CVE-2020-5135.md,2020-10-12
+2026-12-10,MITS-2026-0103,CVE-2021-20016,SonicWall SSLVPN SMA100,,9.8,SonicWall,Critical,advisories/2026-12-10-CVE-2021-20016.md,2021-01-23
+2026-12-10,MITS-2026-0104,CVE-2021-20021,SonicWall SonicWall Email Security,,9.4,SonicWall,Critical,advisories/2026-12-10-CVE-2021-20021.md,2021-04-09
+2026-12-10,MITS-2026-0105,CVE-2021-20022,SonicWall SonicWall Email Security,,6.7,SonicWall,Medium,advisories/2026-12-10-CVE-2021-20022.md,2021-04-09
+2026-12-10,MITS-2026-0106,CVE-2021-20023,SonicWall SonicWall Email Security,,6.7,SonicWall,Medium,advisories/2026-12-10-CVE-2021-20023.md,2021-04-20
+2026-12-10,MITS-2026-0107,CVE-2021-20028,SonicWall Secure Remote Access (SRA),,9.8,SonicWall,Critical,advisories/2026-12-10-CVE-2021-20028.md,2021-07-13
+2026-12-10,MITS-2026-0108,CVE-2021-20035,SonicWall SMA100 Appliances,,7.2,SonicWall,High,advisories/2026-12-10-CVE-2021-20035.md,2021-09-23
+2026-12-10,MITS-2026-0109,CVE-2021-20038,SonicWall SMA 100 Appliances,,9.8,SonicWall,Critical,advisories/2026-12-10-CVE-2021-20038.md,2021-12-07
+2026-12-10,MITS-2026-0110,CVE-2023-44221,SonicWall SMA100 Appliances,,7.2,SonicWall,High,advisories/2026-12-10-CVE-2023-44221.md,2023-12-04
+2026-12-10,MITS-2026-0111,CVE-2024-40766,SonicWall SonicOS,,9.3,SonicWall,Critical,advisories/2026-12-10-CVE-2024-40766.md,2024-08-22
+2026-12-10,MITS-2026-0112,CVE-2024-53704,SonicWall SonicOS,,8.2,SonicWall,High,advisories/2026-12-10-CVE-2024-53704.md,2025-01-07
+2026-12-10,MITS-2026-0113,CVE-2025-23006,SonicWall SMA1000 Appliances,,9.8,SonicWall,Critical,advisories/2026-12-10-CVE-2025-23006.md,2025-01-22
+2026-12-10,MITS-2026-0114,CVE-2018-13383,Fortinet FortiOS and FortiProxy,,4.3,Fortinet,Medium,advisories/2026-12-10-CVE-2018-13383.md,2019-05-29
+2026-12-10,MITS-2026-0115,CVE-2021-44168,Fortinet FortiOS,,3.3,Fortinet,Low,advisories/2026-12-10-CVE-2021-44168.md,2022-01-04
+2026-12-10,MITS-2026-0116,CVE-2025-24472,Fortinet FortiOS and FortiProxy,,9.8,Fortinet,Critical,advisories/2026-12-10-CVE-2025-24472.md,2025-02-11
+2026-12-10,MITS-2026-0117,CVE-2019-6693,Fortinet FortiOS,,4.3,Fortinet,Medium,advisories/2026-12-10-CVE-2019-6693.md,2019-11-21
